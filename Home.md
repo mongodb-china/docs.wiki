@@ -44,4 +44,4 @@ MongoDB翻译成员由两个团队组成：审核组和翻译组。
 ===============
 - 参考[MongoDB中文社区志愿者加入流程](https://github.com/mongodb-china/community-development/wiki/%E7%A4%BE%E5%8C%BA%E5%BF%97%E6%84%BF%E8%80%85%E5%8A%A0%E5%85%A5%E6%B5%81%E7%A8%8B)，申请时注明【文档组】
 - 网上签订[MongoDB的开源提交者协议](http://www.mongodb.com/legal/contributor-agreement)
-- 阅读翻译流程
+- 阅读[翻译流程](https://github.com/mongodb-china/docs/wiki/%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)及[注意事项](https://github.com/mongodb-china/docs/wiki/%E7%BF%BB%E8%AF%91%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
